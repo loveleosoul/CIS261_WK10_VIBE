@@ -1,0 +1,3 @@
+name|id|test1|test2|test3|average|grade
+kleon bright|f44456|34.00|100.00|97.00|77.00|C
+frefg|d56654|90.00|80.00|99.00|89.67|B
